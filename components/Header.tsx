@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Button from "./Button";
+import Logo from "./Logo";
 import ThemeToggle from "./ThemeToggle";
 import { BOOKING_URL, BRAND } from "@/lib";
 
@@ -13,11 +14,8 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 glass border-x-0 border-t-0 !bg-bg/60">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
-        <Link href="/" className="flex items-center gap-2 font-bold tracking-tight">
-          <span className="grid h-7 w-7 place-items-center rounded-md bg-accent font-mono text-sm text-accent-fg">
-            {"{}"}
-          </span>
-          {BRAND}
+        <Link href="/" aria-label={BRAND}>
+          <Logo />
         </Link>
         <nav className="hidden items-center gap-6 text-sm text-muted md:flex" aria-label="Primary">
           {links.map((l) => (

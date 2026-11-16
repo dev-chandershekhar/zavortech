@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Logo from "./Logo";
 import { BRAND } from "@/lib";
 
 export default function Footer() {
@@ -6,7 +7,7 @@ export default function Footer() {
     <footer className="glass border-x-0 border-b-0">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-4">
         <div className="md:col-span-2">
-          <p className="text-lg font-bold">{BRAND}</p>
+          <Logo />
           <p className="mt-2 max-w-sm text-sm text-muted">
             We take AI-built software the last mile to production, inside your repo and under your brand.
           </p>
