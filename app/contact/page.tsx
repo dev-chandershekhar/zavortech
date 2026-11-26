@@ -6,7 +6,7 @@ import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact | ZavorTech",
-  description: "Book a free 30-minute audit or send us a message.",
+  description: "Start a project with ZavorTech. Book a call or send us a message.",
 };
 
 export default function Page() {
@@ -14,10 +14,10 @@ export default function Page() {
     <>
       <PageHero
         eyebrow="Contact"
-        title="Book the free audit."
-        intro="A 30-minute screen share. No code access, no commitment."
+        title="Start your project."
+        intro="Companies and agencies welcome. Book a call or tell us what you need."
       />
-      <Section title="Pick a day">
+      <Section title="Book a call">
         <BookingEmbed />
       </Section>
       <Section tone="soft" title="Or send a message">

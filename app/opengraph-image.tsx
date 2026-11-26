@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "ZavorTech: your AI-built project, ready for production";
+export const alt = "ZavorTech: software built for companies and agencies";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -15,16 +15,16 @@ export default function Image() {
           flexDirection: "column",
           justifyContent: "center",
           padding: 80,
-          background: "linear-gradient(135deg, #16040f 0%, #4F0341 100%)",
+          background: "linear-gradient(135deg, #0c0a09 0%, #3b1d08 100%)",
           color: "#ffffff",
         }}
       >
-        <div style={{ display: "flex", fontSize: 36, color: "#e9a9dc", fontWeight: 700 }}>{"{ } ZavorTech"}</div>
+        <div style={{ display: "flex", fontSize: 36, color: "#fbbf24", fontWeight: 700 }}>{"{ } ZavorTech"}</div>
         <div style={{ display: "flex", marginTop: 32, fontSize: 76, fontWeight: 800, lineHeight: 1.05 }}>
-          Your AI-built project, ready for production.
+          Software built for companies and agencies.
         </div>
-        <div style={{ display: "flex", marginTop: 32, fontSize: 30, color: "#d9c2d3" }}>
-          Secured, tested, deployed and documented.
+        <div style={{ display: "flex", marginTop: 32, fontSize: 30, color: "#a8a29e" }}>
+          Web, mobile, APIs and AI. Shipped by senior engineers.
         </div>
       </div>
     ),

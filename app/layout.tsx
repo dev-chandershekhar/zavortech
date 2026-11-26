@@ -10,29 +10,26 @@ import { BRAND, SITE_URL } from "@/lib";
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 
 const description =
-  "ZavorTech secures, tests, deploys and documents software built with AI tools, inside your repo and under your brand.";
+  "ZavorTech is a software company building web apps, mobile apps, APIs and AI features for companies, and white-label development for agencies.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "ZavorTech | Your AI-built project, ready for production", template: "%s" },
+  title: { default: "ZavorTech | Software built for companies and agencies", template: "%s" },
   description,
   alternates: { canonical: "./" },
   openGraph: {
     type: "website",
     siteName: BRAND,
-    title: "ZavorTech | Your AI-built project, ready for production",
+    title: "ZavorTech | Software built for companies and agencies",
     description,
   },
   twitter: { card: "summary_large_image" },
 };
 
-const themeScript = `try{var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t)}}catch(e){}`;
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={inter.variable} suppressHydrationWarning>
+    <html lang="en" className={inter.variable}>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <JsonLd
           data={[
             { "@context": "https://schema.org", "@type": "Organization", name: BRAND, url: SITE_URL, description },
@@ -49,8 +46,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
           <div className="hero-orb -left-24 -top-24 h-96 w-96 bg-accent" />
-          <div className="hero-orb -right-20 top-1/4 h-80 w-80 bg-[#e9a9dc]" style={{ animationDelay: "-5s" }} />
-          <div className="hero-orb bottom-[-6rem] left-1/3 h-72 w-72 bg-good/50" style={{ animationDelay: "-9s" }} />
+          <div className="hero-orb -right-20 top-1/4 h-80 w-80 bg-alt" style={{ animationDelay: "-5s" }} />
+          <div className="hero-orb bottom-[-6rem] left-1/3 h-72 w-72 bg-alt/60" style={{ animationDelay: "-9s" }} />
         </div>
         <Header />
         <main id="main">{children}</main>

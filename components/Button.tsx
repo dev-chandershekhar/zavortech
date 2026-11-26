@@ -10,12 +10,11 @@ type Props = {
 
 export default function Button({ href, children, variant = "primary", className = "" }: Props) {
   const base =
-    "inline-flex items-center justify-center rounded-lg px-5 py-3 text-sm font-semibold transition-colors";
+    "inline-flex items-center justify-center rounded-[14px] px-5 py-3 text-sm font-semibold transition-all";
   const styles =
     variant === "primary"
-      ? "bg-accent text-accent-fg hover:opacity-90"
-      : "glass text-fg hover:bg-accent-soft/50";
-  // Plausible tagged-events: any link to the booking URL is tracked as a conversion click.
+      ? "bg-accent text-accent-fg glow-btn hover:brightness-110"
+      : "border border-accent/40 text-accent hover:bg-accent/10";
   const track = href === BOOKING_URL ? "plausible-event-name=Book+Audit Click" : "";
   return (
     <Link href={href} className={`${base} ${styles} ${track} ${className}`.trim()}>

@@ -6,7 +6,7 @@ export default function BookingEmbed() {
   if (!calLink) return <BookingCalendar />;
   return (
     <iframe
-      title="Book the free audit"
+      title="Book a call"
       src={`https://cal.com/${calLink}?embed=true&layout=month_view`}
       className="h-[700px] w-full glass rounded-2xl"
       loading="lazy"

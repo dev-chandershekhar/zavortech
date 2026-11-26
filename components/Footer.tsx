@@ -4,33 +4,30 @@ import { BRAND } from "@/lib";
 
 export default function Footer() {
   return (
-    <footer className="glass border-x-0 border-b-0">
+    <footer className="border-t border-line bg-card/60">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-4">
         <div className="md:col-span-2">
           <Logo />
-          <p className="mt-2 max-w-sm text-sm text-muted">
-            We take AI-built software the last mile to production, inside your repo and under your brand.
+          <p className="mt-3 max-w-sm text-sm text-muted">
+            Software engineering for companies and agencies. We build faster, smarter and better, with AI in the loop and senior engineers in charge.
           </p>
-          <p className="mt-4 text-sm text-muted">[Your street address], [City, State]</p>
         </div>
         <div>
-          <p className="text-sm font-semibold">Services</p>
+          <p className="text-sm font-semibold">Quick Links</p>
           <ul className="mt-3 space-y-2 text-sm text-muted">
-            <li><Link href="/production-upgrade" className="hover:text-fg">Production upgrade</Link></li>
-            <li><Link href="/ai-workflow-implementation" className="hover:text-fg">AI workflows</Link></li>
-            <li><Link href="/ai-oversight" className="hover:text-fg">AI oversight</Link></li>
-            <li><Link href="/what-else-we-do#web-development" className="hover:text-fg">Web development</Link></li>
+            <li><Link href="/" className="hover:text-accent">Home</Link></li>
+            <li><Link href="/services" className="hover:text-accent">Services</Link></li>
+            <li><Link href="/about" className="hover:text-accent">About Us</Link></li>
+            <li><Link href="/contact" className="hover:text-accent">Contact Us</Link></li>
           </ul>
         </div>
         <div>
-          <p className="text-sm font-semibold">Company</p>
+          <p className="text-sm font-semibold">Contact</p>
           <ul className="mt-3 space-y-2 text-sm text-muted">
-            <li><Link href="/who-we-are" className="hover:text-fg">Who we are</Link></li>
-            <li><Link href="/contact" className="hover:text-fg">Contact</Link></li>
-            <li><Link href="/privacy" className="hover:text-fg">Privacy</Link></li>
-            <li><Link href="/terms" className="hover:text-fg">Terms</Link></li>
-            <li><a href="mailto:hello@example.com" className="hover:text-fg">hello@example.com</a></li>
-            <li><a href="https://www.linkedin.com/" className="hover:text-fg">LinkedIn</a></li>
+            <li><a href="mailto:hello@example.com" className="hover:text-accent">hello@example.com</a></li>
+            <li>Remote-first, worldwide</li>
+            <li><Link href="/privacy" className="hover:text-accent">Privacy Policy</Link></li>
+            <li><Link href="/terms" className="hover:text-accent">Terms of Service</Link></li>
           </ul>
         </div>
       </div>
